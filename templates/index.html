@@ -1,0 +1,10 @@
+<!doctype html><title>Fashion CNN</title>
+<h1>Fashion CNN classifier</h1>
+<p>Upload a clothing image. The model expects a single centred item, like FashionMNIST.</p>
+<form id="f"><input type="file" name="image" accept="image/*" required><button>Predict</button></form>
+<pre id="out"></pre>
+<script>
+document.getElementById('f').onsubmit=async e=>{e.preventDefault();
+ const r=await fetch('/api/predict',{method:'POST',body:new FormData(e.target)});
+ document.getElementById('out').textContent=JSON.stringify(await r.json(),null,2);};
+</script>

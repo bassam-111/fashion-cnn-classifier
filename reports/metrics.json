@@ -1,0 +1,149 @@
+{
+  "dataset": "FashionMNIST (Zalando Research)",
+  "train_size": 55000,
+  "val_size": 5000,
+  "test_size": 10000,
+  "epochs": 10,
+  "seed": 42,
+  "device": "CPU",
+  "training_seconds": 928.2,
+  "best_val_accuracy": 0.8904,
+  "test_loss": 0.35419937896728515,
+  "test_accuracy": 0.8796,
+  "macro_f1": 0.8794893561091511,
+  "per_class": {
+    "T-shirt/top": {
+      "precision": 0.8138862102217936,
+      "recall": 0.844,
+      "f1": 0.8286696121747668,
+      "support": 1000
+    },
+    "Trouser": {
+      "precision": 0.9897540983606558,
+      "recall": 0.966,
+      "f1": 0.9777327935222672,
+      "support": 1000
+    },
+    "Pullover": {
+      "precision": 0.8809261300992283,
+      "recall": 0.799,
+      "f1": 0.8379653906659675,
+      "support": 1000
+    },
+    "Dress": {
+      "precision": 0.8538461538461538,
+      "recall": 0.888,
+      "f1": 0.8705882352941177,
+      "support": 1000
+    },
+    "Coat": {
+      "precision": 0.779707495429616,
+      "recall": 0.853,
+      "f1": 0.8147086914995224,
+      "support": 1000
+    },
+    "Sandal": {
+      "precision": 0.9789695057833859,
+      "recall": 0.931,
+      "f1": 0.9543823680164019,
+      "support": 1000
+    },
+    "Shirt": {
+      "precision": 0.6558237145855194,
+      "recall": 0.625,
+      "f1": 0.6400409626216077,
+      "support": 1000
+    },
+    "Sneaker": {
+      "precision": 0.9026876737720111,
+      "recall": 0.974,
+      "f1": 0.9369889369889369,
+      "support": 1000
+    },
+    "Bag": {
+      "precision": 0.9838056680161943,
+      "recall": 0.972,
+      "f1": 0.977867203219316,
+      "support": 1000
+    },
+    "Ankle boot": {
+      "precision": 0.9682051282051282,
+      "recall": 0.944,
+      "f1": 0.9559493670886077,
+      "support": 1000
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.1386962481672114,
+      "train_accuracy": 0.6687090909090909,
+      "val_loss": 0.61714013671875,
+      "val_accuracy": 0.7754
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8347654971642927,
+      "train_accuracy": 0.7850545454545454,
+      "val_loss": 0.4934253723144531,
+      "val_accuracy": 0.8274
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7801716154445302,
+      "train_accuracy": 0.8106,
+      "val_loss": 0.43214369506835937,
+      "val_accuracy": 0.8502
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7447247487935152,
+      "train_accuracy": 0.8289454545454545,
+      "val_loss": 0.4155959533691406,
+      "val_accuracy": 0.8594
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.7221391466227445,
+      "train_accuracy": 0.8378545454545454,
+      "val_loss": 0.378099951171875,
+      "val_accuracy": 0.871
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.7086036154573614,
+      "train_accuracy": 0.8444,
+      "val_loss": 0.35465494079589843,
+      "val_accuracy": 0.8832
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6935098603421992,
+      "train_accuracy": 0.8516181818181818,
+      "val_loss": 0.3444075866699219,
+      "val_accuracy": 0.8864
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6854248113372109,
+      "train_accuracy": 0.8528363636363636,
+      "val_loss": 0.3399578826904297,
+      "val_accuracy": 0.8874
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6762816212220626,
+      "train_accuracy": 0.8579636363636364,
+      "val_loss": 0.33711123962402345,
+      "val_accuracy": 0.8886
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6721389560005882,
+      "train_accuracy": 0.8603818181818181,
+      "val_loss": 0.3345955963134766,
+      "val_accuracy": 0.8904
+    }
+  ],
+  "note": "Measured on the official 10,000-image FashionMNIST test set; checkpoint selected by validation accuracy."
+}
