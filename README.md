@@ -1,5 +1,7 @@
 # Fashion CNN Classifier
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/bassam-111/fashion-cnn-classifier)
+
 A small PyTorch convolutional neural network trained from scratch on
 [FashionMNIST](https://github.com/zalandoresearch/fashion-mnist) (Zalando Research),
 with a Flask demo, a CLI predictor, and measured evaluation reports.
